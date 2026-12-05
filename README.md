@@ -26,12 +26,12 @@ Generator flange DIN: SOP, BLFF, dan WNRF untuk PN10/PN16, DN10 sampai DN300.
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_flange_v0.1.10.rbz`.
-3. Atau salin manual: `chiisa_flange.rbz` dan folder `chiisa_flange/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_flange.rb` dan folder `chiisa_flange/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_flange.rb        # loader extension
+chiisa_flange.rb           # loader extension
 chiisa_flange/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
